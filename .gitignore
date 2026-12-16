@@ -1,0 +1,23 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Dependências e build
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.pyc
+.venv/
+
+# Logs e temporários
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
